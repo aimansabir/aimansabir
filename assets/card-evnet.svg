@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="EV-Net: Unlocking idle home EV chargers across Pakistan."><style>
+.d{font-family:'Bricolage Grotesque','Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif;font-weight:800}
+.b{font-family:'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.s{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic}
+.m{font-family:'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.bob{animation:bob 4s ease-in-out infinite}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:400}60%,100%{stroke-dashoffset:0}}@keyframes tl{0%,30%{opacity:1}33.3%,100%{opacity:0}}</style><defs><clipPath id="cc"><rect width="600" height="360" rx="28"/></clipPath></defs><g clip-path="url(#cc)"><rect width="600" height="360" fill="#1a1724"/><circle cx="560" cy="40" r="180" fill="#78c7ff" opacity=".07"/><text class="d" x="22" y="190" font-size="170" fill="none" stroke="#78c7ff" stroke-width="2" opacity=".35" letter-spacing="-8">02</text></g><rect x="1" y="1" width="598" height="358" rx="27" fill="none" stroke="rgba(244,238,228,.12)" stroke-width="2"/><circle cx="480" cy="100" r="58" fill="#78c7ff" opacity=".12" class="pulse"/><circle cx="480" cy="100" r="40" fill="#78c7ff"/><path d="M486,72 L464,104 L480,104 L474,130 L498,94 L482,94Z" fill="#100e17"/><rect x="508" y="40" width="62" height="24" rx="12" fill="#100e17" stroke="#78c7ff" stroke-width="1.5"/><circle class="pulse" cx="522" cy="52" r="4" fill="#c6f25e"/><text class="m" x="530" y="57" font-size="12" font-weight="700" fill="#f4eee4">LIVE</text><text class="d" x="36" y="240" font-size="42" fill="#f4eee4" letter-spacing="-1">EV-Net</text><text class="m" x="36" y="268" font-size="12.5" letter-spacing="1.6" fill="#78c7ff">FULL-STACK MARKETPLACE · LIVE</text><text class="b" x="36" y="298" font-size="19" fill="#aaa3b9">Unlocking idle home EV chargers across</text><text class="b" x="36" y="324" font-size="19" fill="#aaa3b9">Pakistan.</text><g transform="translate(548,236)"><circle r="24" fill="#78c7ff"/><path d="M-7,7 L7,-7 M-5,-7 H7 V5" stroke="#100e17" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>

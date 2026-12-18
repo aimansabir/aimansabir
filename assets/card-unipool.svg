@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="360" viewBox="0 0 600 360" role="img" aria-label="UniPool: Verified campus carpooling, from Figma to database."><style>
+.d{font-family:'Bricolage Grotesque','Arial Black','Segoe UI Black','Helvetica Neue',Arial,sans-serif;font-weight:800}
+.b{font-family:'Bricolage Grotesque','Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.s{font-family:'Instrument Serif',Georgia,'Times New Roman',serif;font-style:italic}
+.m{font-family:'JetBrains Mono',Consolas,'SFMono-Regular',Menlo,'Courier New',monospace}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+@keyframes up{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.bob{animation:bob 4s ease-in-out infinite}
+.spin{animation:spin 14s linear infinite;transform-box:fill-box;transform-origin:center}
+.pulse{animation:pulse 1.6s ease-in-out infinite}
+@keyframes draw{0%{stroke-dashoffset:400}60%,100%{stroke-dashoffset:0}}@keyframes tl{0%,30%{opacity:1}33.3%,100%{opacity:0}}</style><defs><clipPath id="cc"><rect width="600" height="360" rx="28"/></clipPath></defs><g clip-path="url(#cc)"><rect width="600" height="360" fill="#1a1724"/><circle cx="560" cy="40" r="180" fill="#c6f25e" opacity=".07"/><text class="d" x="22" y="190" font-size="170" fill="none" stroke="#c6f25e" stroke-width="2" opacity=".35" letter-spacing="-8">01</text></g><rect x="1" y="1" width="598" height="358" rx="27" fill="none" stroke="rgba(244,238,228,.12)" stroke-width="2"/><path id="rt" d="M410,150 C440,70 500,150 540,60" fill="none" stroke="#c6f25e" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/><circle cx="410" cy="150" r="9" fill="#100e17" stroke="#c6f25e" stroke-width="3"/><path d="M540,38 a14,14 0 0 1 14,14 c0,12 -14,24 -14,24 c0,0 -14,-12 -14,-24 a14,14 0 0 1 14,-14z" fill="#c6f25e"/><circle cx="540" cy="52" r="5" fill="#100e17"/><g><rect x="-13" y="-8" width="26" height="16" rx="6" fill="#f4eee4"/><animateMotion dur="4s" repeatCount="indefinite" rotate="auto"><mpath href="#rt"/></animateMotion></g><text class="m" x="404" y="182" font-size="12" fill="#aaa3b9">campus → home · verified</text><text class="d" x="36" y="240" font-size="42" fill="#f4eee4" letter-spacing="-1">UniPool</text><text class="m" x="36" y="268" font-size="12.5" letter-spacing="1.6" fill="#c6f25e">FULL-STACK · UI/UX · MOBILE-FIRST</text><text class="b" x="36" y="298" font-size="19" fill="#aaa3b9">Verified campus carpooling, from Figma to</text><text class="b" x="36" y="324" font-size="19" fill="#aaa3b9">database.</text><g transform="translate(548,236)"><circle r="24" fill="#c6f25e"/><path d="M-7,7 L7,-7 M-5,-7 H7 V5" stroke="#100e17" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
