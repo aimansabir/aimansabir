@@ -58,30 +58,13 @@ My favourite problems sit between people and technology. How do you turn an algo
 |:-:|---|---|
 | 🧪 | [**Calibra Code**](https://github.com/aimansabir/calibra-code) | A Python debugging workspace that studies when students should trust AI coding advice. *AI × HCI research, in progress.* |
 | 🐧 | [**xv6 Labs**](https://github.com/aimansabir/xv6-labs) | Kernel labs on the xv6 teaching operating system, in C. |
-| ☁️ | [**Nimbus Vault**](https://github.com/aimansabir/nimbus-vault) | JavaScript project. |
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-studio-dark.svg">
-  <img src="assets/title-studio-light.svg" width="100%" alt="(03) Design studio: Before the code, there's the craft.">
-</picture>
-
-Campaigns, event identities, executive posters and illustration. Design is how I learned to care about the person on the other side of the screen, and every product I build still starts here.
-
-<p align="center">
-  <a href="https://aimanportfolio.vercel.app/#studio"><img src="https://aimanportfolio.vercel.app/assets/opt/posters-carnivalx-reveal.webp" height="250" alt="CarnivalX reveal poster"></a>
-  <a href="https://aimanportfolio.vercel.app/#studio"><img src="https://aimanportfolio.vercel.app/assets/opt/posters-sapna-finallll.webp" height="250" alt="Sapna film poster"></a>
-  <a href="https://aimanportfolio.vercel.app/#studio"><img src="https://aimanportfolio.vercel.app/assets/opt/posters-early-bird.webp" height="250" alt="Early Bird ticket campaign"></a>
-  <a href="https://aimanportfolio.vercel.app/#studio"><img src="https://aimanportfolio.vercel.app/assets/opt/posters-portrait-sketch.webp" height="250" alt="Portrait sketch illustration"></a>
-</p>
-<p align="center"><a href="https://aimanportfolio.vercel.app/#studio"><b>See the whole studio ↗</b></a></p>
+| ☁️ | [**Nimbus Vault**](https://github.com/aimansabir/nimbus-vault) | Enterprise cloud storage on Microsoft Azure: upload, share, version and recover files, with malware scanning, Sentinel threat detection and SOAR playbooks, and a second-region replica for disaster recovery. *246 automated tests.* |
 
 <br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-toolkit-dark.svg">
-  <img src="assets/title-toolkit-light.svg" width="100%" alt="(04) Toolkit: A brain with many tabs open.">
+  <img src="assets/title-toolkit-light.svg" width="100%" alt="(03) Toolkit: A brain with many tabs open.">
 </picture>
 
 <table>
@@ -111,7 +94,7 @@ Campaigns, event identities, executive posters and illustration. Design is how I
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-activity-dark.svg">
-  <img src="assets/title-activity-light.svg" width="100%" alt="(05) Activity: The receipts.">
+  <img src="assets/title-activity-light.svg" width="100%" alt="(04) Activity: The receipts.">
 </picture>
 
 <p align="center">
